@@ -1,0 +1,506 @@
+================================================================================
+RED NEURONAL PARA PREDICCIÓN DE ESTADÍSTICAS NBA
+Variables Objetivo: PPG, RPG, APG
+================================================================================
+
+1. CARGANDO Y PREPARANDO DATOS
+--------------------------------------------------------------------------------
+✗ Error: No se encontró 'nba_data_scaled.csv'
+  Por favor, ejecuta primero el script de EDA para generar el dataset procesado
+
+✓ Variables objetivo: ['PPG', 'RPG', 'APG']
+
+1. CARGANDO Y PREPARANDO DATOS
+--------------------------------------------------------------------------------
+✓ Dataset cargado: 50 filas x 39 columnas
+
+✓ Variables objetivo: ['PPG', 'RPG', 'APG']
+✓ Características seleccionadas: 35
+  Primeras 10: ['GP', 'MPG', 'SPG', 'BPG', 'FG%', 'FGM', 'FGA', '3PM', '3PA', '3P%']
+✓ Datos preparados: 50 muestras válidas
+✓ Forma de X: (50, 35)
+✓ Forma de y: (50, 3)
+
+2. DIVIDIENDO DATOS EN CONJUNTOS
+--------------------------------------------------------------------------------
+✓ Conjunto de entrenamiento: 40 muestras (80.0%)
+✓ Conjunto de prueba: 10 muestras (20.0%)
+
+3. ENTRENANDO RED NEURONAL
+--------------------------------------------------------------------------------
+Configuración del modelo:
+  - Arquitectura: (128, 64, 32)
+  - Activación: relu
+  - Solver: adam
+  - Máximo de iteraciones: 2000
+  - Early stopping: True
+
+Entrenando modelo...
+Iteration 1, loss = 0.71263182
+Validation score: 0.139741
+Iteration 2, loss = 0.55164464
+Validation score: 0.231113
+Iteration 3, loss = 0.43968500
+Validation score: 0.324630
+Iteration 4, loss = 0.35457192
+Validation score: 0.406677
+Iteration 5, loss = 0.29389240
+Validation score: 0.471634
+Iteration 6, loss = 0.24651490
+Validation score: 0.528999
+Iteration 7, loss = 0.20748284
+Validation score: 0.576302
+Iteration 8, loss = 0.17311631
+Validation score: 0.616515
+Iteration 9, loss = 0.14394235
+Validation score: 0.649311
+Iteration 10, loss = 0.12200913
+Validation score: 0.671966
+Iteration 11, loss = 0.10692125
+Validation score: 0.686628
+Iteration 12, loss = 0.09721151
+Validation score: 0.696292
+Iteration 13, loss = 0.09098540
+Validation score: 0.708905
+Iteration 14, loss = 0.08732289
+Validation score: 0.719123
+Iteration 15, loss = 0.08363533
+Validation score: 0.731504
+Iteration 16, loss = 0.07918015
+Validation score: 0.743401
+Iteration 17, loss = 0.07456745
+Validation score: 0.751744
+Iteration 18, loss = 0.07016740
+Validation score: 0.754468
+Iteration 19, loss = 0.06548547
+Validation score: 0.753465
+Iteration 20, loss = 0.06066381
+Validation score: 0.749691
+Iteration 21, loss = 0.05600164
+Validation score: 0.744877
+Iteration 22, loss = 0.05150185
+Validation score: 0.740844
+Iteration 23, loss = 0.04754625
+Validation score: 0.739695
+Iteration 24, loss = 0.04418315
+Validation score: 0.741039
+Iteration 25, loss = 0.04164017
+Validation score: 0.744111
+Iteration 26, loss = 0.03978498
+Validation score: 0.747313
+Iteration 27, loss = 0.03816630
+Validation score: 0.750931
+Iteration 28, loss = 0.03648421
+Validation score: 0.754336
+Iteration 29, loss = 0.03493051
+Validation score: 0.757036
+Iteration 30, loss = 0.03344624
+Validation score: 0.759066
+Iteration 31, loss = 0.03188762
+Validation score: 0.760415
+Iteration 32, loss = 0.03030703
+Validation score: 0.761761
+Iteration 33, loss = 0.02872299
+Validation score: 0.763633
+Iteration 34, loss = 0.02729617
+Validation score: 0.766006
+Iteration 35, loss = 0.02585487
+Validation score: 0.768525
+Iteration 36, loss = 0.02452324
+Validation score: 0.771002
+Iteration 37, loss = 0.02348436
+Validation score: 0.773383
+Iteration 38, loss = 0.02270256
+Validation score: 0.776159
+Iteration 39, loss = 0.02200533
+Validation score: 0.778778
+Iteration 40, loss = 0.02117253
+Validation score: 0.781221
+Iteration 41, loss = 0.02020660
+Validation score: 0.783538
+Iteration 42, loss = 0.01921063
+Validation score: 0.785651
+Iteration 43, loss = 0.01826740
+Validation score: 0.787840
+Iteration 44, loss = 0.01738575
+Validation score: 0.790204
+Iteration 45, loss = 0.01653700
+Validation score: 0.792779
+Iteration 46, loss = 0.01572343
+Validation score: 0.795489
+Iteration 47, loss = 0.01494879
+Validation score: 0.797859
+Iteration 48, loss = 0.01425594
+Validation score: 0.799263
+Iteration 49, loss = 0.01363173
+Validation score: 0.800520
+Iteration 50, loss = 0.01299280
+Validation score: 0.801740
+Iteration 51, loss = 0.01233428
+Validation score: 0.803182
+Iteration 52, loss = 0.01171757
+Validation score: 0.804823
+Iteration 53, loss = 0.01118082
+Validation score: 0.806770
+Iteration 54, loss = 0.01070900
+Validation score: 0.809646
+Iteration 55, loss = 0.01026769
+Validation score: 0.813043
+Iteration 56, loss = 0.00981902
+Validation score: 0.816239
+Iteration 57, loss = 0.00937482
+Validation score: 0.819123
+Iteration 58, loss = 0.00895319
+Validation score: 0.821808
+Iteration 59, loss = 0.00857192
+Validation score: 0.824137
+Iteration 60, loss = 0.00821439
+Validation score: 0.826395
+Iteration 61, loss = 0.00787264
+Validation score: 0.828663
+Iteration 62, loss = 0.00755889
+Validation score: 0.830744
+Iteration 63, loss = 0.00726645
+Validation score: 0.832479
+Iteration 64, loss = 0.00699518
+Validation score: 0.833994
+Iteration 65, loss = 0.00673947
+Validation score: 0.835356
+Iteration 66, loss = 0.00654756
+Validation score: 0.836662
+Iteration 67, loss = 0.00633306
+Validation score: 0.837753
+Iteration 68, loss = 0.00610317
+Validation score: 0.838561
+Iteration 69, loss = 0.00589218
+Validation score: 0.838943
+Iteration 70, loss = 0.00572413
+Validation score: 0.839462
+Iteration 71, loss = 0.00556407
+Validation score: 0.839865
+Iteration 72, loss = 0.00543542
+Validation score: 0.840583
+Iteration 73, loss = 0.00530544
+Validation score: 0.841537
+Iteration 74, loss = 0.00516225
+Validation score: 0.842203
+Iteration 75, loss = 0.00503970
+Validation score: 0.842256
+Iteration 76, loss = 0.00492023
+Validation score: 0.841751
+Iteration 77, loss = 0.00480737
+Validation score: 0.841364
+Iteration 78, loss = 0.00472400
+Validation score: 0.841563
+Iteration 79, loss = 0.00462942
+Validation score: 0.842272
+Iteration 80, loss = 0.00453463
+Validation score: 0.843128
+Iteration 81, loss = 0.00446174
+Validation score: 0.843778
+Iteration 82, loss = 0.00437924
+Validation score: 0.844300
+Iteration 83, loss = 0.00430319
+Validation score: 0.845067
+Iteration 84, loss = 0.00423451
+Validation score: 0.846014
+Iteration 85, loss = 0.00415992
+Validation score: 0.846687
+Iteration 86, loss = 0.00409828
+Validation score: 0.846707
+Iteration 87, loss = 0.00402906
+Validation score: 0.846345
+Iteration 88, loss = 0.00396610
+Validation score: 0.846024
+Iteration 89, loss = 0.00390961
+Validation score: 0.845946
+Iteration 90, loss = 0.00385510
+Validation score: 0.846031
+Iteration 91, loss = 0.00379553
+Validation score: 0.846219
+Iteration 92, loss = 0.00374764
+Validation score: 0.846277
+Iteration 93, loss = 0.00370381
+Validation score: 0.846111
+Iteration 94, loss = 0.00365437
+Validation score: 0.846044
+Iteration 95, loss = 0.00360703
+Validation score: 0.846278
+Iteration 96, loss = 0.00356607
+Validation score: 0.846653
+Iteration 97, loss = 0.00352388
+Validation score: 0.847176
+Iteration 98, loss = 0.00348046
+Validation score: 0.847942
+Iteration 99, loss = 0.00344335
+Validation score: 0.848763
+Iteration 100, loss = 0.00340755
+Validation score: 0.849336
+Iteration 101, loss = 0.00337269
+Validation score: 0.849572
+Iteration 102, loss = 0.00333821
+Validation score: 0.849594
+Iteration 103, loss = 0.00330832
+Validation score: 0.849846
+Iteration 104, loss = 0.00327451
+Validation score: 0.850260
+Iteration 105, loss = 0.00324511
+Validation score: 0.850468
+Iteration 106, loss = 0.00321407
+Validation score: 0.850465
+Iteration 107, loss = 0.00318805
+Validation score: 0.850598
+Iteration 108, loss = 0.00316314
+Validation score: 0.850934
+Iteration 109, loss = 0.00313180
+Validation score: 0.851274
+Iteration 110, loss = 0.00310805
+Validation score: 0.851440
+Iteration 111, loss = 0.00307928
+Validation score: 0.851639
+Iteration 112, loss = 0.00306287
+Validation score: 0.852118
+Iteration 113, loss = 0.00303580
+Validation score: 0.852549
+Iteration 114, loss = 0.00301600
+Validation score: 0.852529
+Iteration 115, loss = 0.00299202
+Validation score: 0.852243
+Iteration 116, loss = 0.00297166
+Validation score: 0.852075
+Iteration 117, loss = 0.00295194
+Validation score: 0.852158
+Iteration 118, loss = 0.00293020
+Validation score: 0.852363
+Iteration 119, loss = 0.00291573
+Validation score: 0.852507
+Iteration 120, loss = 0.00289196
+Validation score: 0.852729
+Iteration 121, loss = 0.00287472
+Validation score: 0.853069
+Iteration 122, loss = 0.00285510
+Validation score: 0.853403
+Iteration 123, loss = 0.00284209
+Validation score: 0.853576
+Iteration 124, loss = 0.00282182
+Validation score: 0.853726
+Iteration 125, loss = 0.00281364
+Validation score: 0.854036
+Iteration 126, loss = 0.00279268
+Validation score: 0.854256
+Iteration 127, loss = 0.00278204
+Validation score: 0.854128
+Iteration 128, loss = 0.00276073
+Validation score: 0.853926
+Iteration 129, loss = 0.00275633
+Validation score: 0.854055
+Iteration 130, loss = 0.00273449
+Validation score: 0.854136
+Iteration 131, loss = 0.00272869
+Validation score: 0.854095
+Iteration 132, loss = 0.00271082
+Validation score: 0.854007
+Iteration 133, loss = 0.00270017
+Validation score: 0.854050
+Iteration 134, loss = 0.00268544
+Validation score: 0.854168
+Iteration 135, loss = 0.00267395
+Validation score: 0.854183
+Iteration 136, loss = 0.00266246
+Validation score: 0.854100
+Iteration 137, loss = 0.00265065
+Validation score: 0.854027
+Iteration 138, loss = 0.00263975
+Validation score: 0.853992
+Iteration 139, loss = 0.00262811
+Validation score: 0.853922
+Iteration 140, loss = 0.00261830
+Validation score: 0.853844
+Iteration 141, loss = 0.00260991
+Validation score: 0.853816
+Iteration 142, loss = 0.00260159
+Validation score: 0.853800
+Iteration 143, loss = 0.00259118
+Validation score: 0.853726
+Iteration 144, loss = 0.00258467
+Validation score: 0.853656
+Iteration 145, loss = 0.00257375
+Validation score: 0.853695
+Iteration 146, loss = 0.00256732
+Validation score: 0.853850
+Iteration 147, loss = 0.00255823
+Validation score: 0.853985
+Iteration 148, loss = 0.00255172
+Validation score: 0.854012
+Iteration 149, loss = 0.00254338
+Validation score: 0.853994
+Iteration 150, loss = 0.00253736
+Validation score: 0.853972
+Iteration 151, loss = 0.00253040
+Validation score: 0.853967
+Iteration 152, loss = 0.00252410
+Validation score: 0.853990
+Iteration 153, loss = 0.00251721
+Validation score: 0.854068
+Iteration 154, loss = 0.00251088
+Validation score: 0.854154
+Iteration 155, loss = 0.00250604
+Validation score: 0.854174
+Iteration 156, loss = 0.00249978
+Validation score: 0.854152
+Iteration 157, loss = 0.00249602
+Validation score: 0.854124
+Iteration 158, loss = 0.00248906
+Validation score: 0.854086
+Iteration 159, loss = 0.00248605
+Validation score: 0.854051
+Iteration 160, loss = 0.00248028
+Validation score: 0.854048
+Iteration 161, loss = 0.00247649
+Validation score: 0.854065
+Iteration 162, loss = 0.00247107
+Validation score: 0.854063
+Iteration 163, loss = 0.00246766
+Validation score: 0.853997
+Iteration 164, loss = 0.00246355
+Validation score: 0.853876
+Iteration 165, loss = 0.00245941
+Validation score: 0.853758
+Iteration 166, loss = 0.00245649
+Validation score: 0.853684
+Iteration 167, loss = 0.00245306
+Validation score: 0.853674
+Iteration 168, loss = 0.00244990
+Validation score: 0.853705
+Iteration 169, loss = 0.00244667
+Validation score: 0.853686
+Iteration 170, loss = 0.00244467
+Validation score: 0.853623
+Iteration 171, loss = 0.00244094
+Validation score: 0.853571
+Iteration 172, loss = 0.00243962
+Validation score: 0.853543
+Iteration 173, loss = 0.00243572
+Validation score: 0.853525
+Iteration 174, loss = 0.00243406
+Validation score: 0.853479
+Iteration 175, loss = 0.00243083
+Validation score: 0.853470
+Iteration 176, loss = 0.00242931
+Validation score: 0.853509
+Iteration 177, loss = 0.00242639
+Validation score: 0.853531
+Validation score did not improve more than tol=0.000100 for 50 consecutive epochs. Stopping.
+✓ Modelo entrenado exitosamente
+
+4. EVALUANDO RENDIMIENTO DEL MODELO
+--------------------------------------------------------------------------------
+
+PPG (Puntos por Partido)
+------------------------------------------------------------
+  ENTRENAMIENTO:
+    R² Score:  0.9490
+    RMSE:      0.2305
+    MAE:       0.0738
+  PRUEBA:
+    R² Score:  0.9608
+    RMSE:      0.1743
+    MAE:       0.1556
+RPG (Rebotes por Partido)
+------------------------------------------------------------
+  ENTRENAMIENTO:
+    R² Score:  0.9886
+    RMSE:      0.1114
+    MAE:       0.0466
+  PRUEBA:
+    R² Score:  0.7357
+    RMSE:      0.3683
+    MAE:       0.2824
+APG (Asistencias por Partido)
+------------------------------------------------------------
+  ENTRENAMIENTO:
+    R² Score:  0.9745
+    RMSE:      0.1693
+    MAE:       0.0675
+  PRUEBA:
+    R² Score:  0.8514
+    RMSE:      0.2401
+    MAE:       0.2066
+
+============================================================
+MÉTRICAS PROMEDIO (todas las variables objetivo)
+============================================================
+
+  ENTRENAMIENTO (promedio):
+    R² Score:  0.9707
+    RMSE:      0.1704
+    MAE:       0.0626
+
+  PRUEBA (promedio):
+    R² Score:  0.8493
+    RMSE:      0.2609
+    MAE:       0.2149
+
+5. GENERANDO VISUALIZACIONES
+--------------------------------------------------------------------------------
+✓ Gráfico 1: Predicciones vs Valores Reales guardado
+✓ Gráfico 2: Análisis de Residuales guardado
+✓ Gráfico 3: Comparación de Métricas guardado
+✓ Gráfico 4: Distribución de Errores guardado
+
+6. ANÁLISIS DE IMPORTANCIA DE CARACTERÍSTICAS
+--------------------------------------------------------------------------------
+
+Top 15 características más importantes:
+Característica  Importancia
+           3P%     0.098808
+           BPG     0.097336
+           EFF     0.097218
+  FGM_per_game     0.096992
+           3PA     0.096863
+            GP     0.096633
+           FG%     0.096586
+  3PM_per_game     0.096506
+           MPG     0.096441
+           3PM     0.096231
+           TS%     0.096155
+           STL     0.095659
+           BLK     0.095173
+           AST     0.094417
+            PF     0.094160
+
+✓ Importancia de características guardada en 'importancia_caracteristicas.csv'
+✓ Gráfico 5: Importancia de Características guardado
+
+7. GUARDANDO MODELO Y METADATOS
+--------------------------------------------------------------------------------
+✓ Modelo guardado: modelo_red_neuronal_nba.pkl
+✓ Información del modelo guardada: info_modelo.json
+
+================================================================================
+ENTRENAMIENTO COMPLETADO EXITOSAMENTE
+================================================================================
+
+📊 RESUMEN DE RESULTADOS:
+  - Variables objetivo predichas: PPG, RPG, APG
+  - Características utilizadas: 35
+  - Muestras de entrenamiento: 40
+  - Muestras de prueba: 10
+  - R² Score promedio (prueba): 0.8493
+  - RMSE promedio (prueba): 0.2609
+  - MAE promedio (prueba): 0.2149
+
+📁 ARCHIVOS GENERADOS:
+  - modelo_red_neuronal_nba.pkl (modelo entrenado)
+  - info_modelo.json (información del modelo)
+  - importancia_caracteristicas.csv (importancia de características)
+  - visualizaciones_modelo/ (5 gráficos de análisis)
+
+💡 PRÓXIMOS PASOS SUGERIDOS:
+  1. Revisar las visualizaciones generadas
+  2. Analizar la importancia de características
+  3. Experimentar con diferentes arquitecturas de red
+  4. Ajustar hiperparámetros para mejorar el rendimiento
+  5. Usar el modelo guardado para hacer predicciones en nuevos datos
+
+================================================================================

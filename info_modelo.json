@@ -1,0 +1,117 @@
+{
+  "feature_columns": [
+    "GP",
+    "MPG",
+    "SPG",
+    "BPG",
+    "FG%",
+    "FGM",
+    "FGA",
+    "3PM",
+    "3PA",
+    "3P%",
+    "FTM",
+    "FTA",
+    "FT%",
+    "TS%",
+    "OREB",
+    "DREB",
+    "TPG",
+    "MIN",
+    "PTS",
+    "REB",
+    "AST",
+    "STL",
+    "BLK",
+    "TOV",
+    "PF",
+    "+/-",
+    "EFF",
+    "PER_simple",
+    "FGM_per_game",
+    "FGA_per_game",
+    "3PM_per_game",
+    "3PA_per_game",
+    "MIN_per_game",
+    "Total_REB",
+    "TM_encoded"
+  ],
+  "target_variables": [
+    "PPG",
+    "RPG",
+    "APG"
+  ],
+  "model_config": {
+    "hidden_layer_sizes": [
+      128,
+      64,
+      32
+    ],
+    "activation": "relu",
+    "solver": "adam",
+    "alpha": 0.001,
+    "batch_size": "auto",
+    "learning_rate": "adaptive",
+    "learning_rate_init": 0.001,
+    "max_iter": 2000,
+    "shuffle": true,
+    "random_state": 42,
+    "tol": 0.0001,
+    "verbose": true,
+    "warm_start": false,
+    "momentum": 0.9,
+    "nesterovs_momentum": true,
+    "early_stopping": true,
+    "validation_fraction": 0.15,
+    "beta_1": 0.9,
+    "beta_2": 0.999,
+    "epsilon": 1e-08,
+    "n_iter_no_change": 50
+  },
+  "metrics": {
+    "PPG": {
+      "train": {
+        "r2": 0.9489948381953498,
+        "rmse": 0.23049187009315894,
+        "mae": 0.073841268503639
+      },
+      "test": {
+        "r2": 0.9607941243203495,
+        "rmse": 0.17426798677300684,
+        "mae": 0.15560621750091785
+      }
+    },
+    "RPG": {
+      "train": {
+        "r2": 0.9885660626473325,
+        "rmse": 0.11138303039392297,
+        "mae": 0.04656833034927711
+      },
+      "test": {
+        "r2": 0.7356666598549768,
+        "rmse": 0.3683059447192441,
+        "mae": 0.28240204545278524
+      }
+    },
+    "APG": {
+      "train": {
+        "r2": 0.9744671590821925,
+        "rmse": 0.16927052686703914,
+        "mae": 0.06745210427833082
+      },
+      "test": {
+        "r2": 0.8513890594717499,
+        "rmse": 0.24009199308099366,
+        "mae": 0.20663042519470273
+      }
+    }
+  },
+  "n_samples_train": 40,
+  "n_samples_test": 10,
+  "avg_train_r2": 0.9706760199749582,
+  "avg_test_r2": 0.849283281215692,
+  "avg_train_rmse": 0.17038180911804035,
+  "avg_test_rmse": 0.2608886415244149,
+  "avg_train_mae": 0.06262056771041564,
+  "avg_test_mae": 0.2148795627161353
+}
